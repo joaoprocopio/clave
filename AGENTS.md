@@ -1,6 +1,6 @@
 # AGENTS.md
 
-This repo holds clave, an AI-native digital audio workstation (DAW).
+This repo holds clave, an open-source, AI-native digital audio workstation (DAW) that any agent can play.
 
 ## Rules
 
