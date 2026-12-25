@@ -23,3 +23,7 @@ _Avoid_: Version, timeline, cut, sequence, edit
 **Track**:
 Everything about one sound of a song in one place, such as the kick or the vocals: the sound itself, when it plays, its volume, and its effects. The whole piece of music is a song, never a track.
 _Avoid_: Channel, instrument, part, lane, voice
+
+**Clip**:
+A stretch of MIDI or of audio on a track, such as a four-bar kick beat or a recorded verse. A clip belongs to the project, and an arrangement says where it plays. A change to a clip is heard everywhere it plays, and a person who wants one place to differ separates that place into a new clip.
+_Avoid_: Pattern, loop, phrase, region, take
