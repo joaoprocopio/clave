@@ -47,3 +47,7 @@ _Avoid_: Master, output, stereo out, mix bus, final
 **Instrument**:
 What turns the notes of a MIDI clip into sound, such as a piano or a recorded kick. An audio clip is already sound, so it plays without an instrument.
 _Avoid_: Generator, sound, synth, sampler, plugin
+
+**Effect**:
+What changes a sound that already exists, such as a reverb, a compressor, or an equalizer. An effect sits on a track, a group, a bus, or the main.
+_Avoid_: FX, processor, insert, device, filter
