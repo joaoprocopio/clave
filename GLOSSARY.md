@@ -27,3 +27,7 @@ _Avoid_: Channel, instrument, part, lane, voice
 **Clip**:
 A stretch of MIDI or of audio on a track, such as a four-bar kick beat or a recorded verse. A clip belongs to the project, and an arrangement says where it plays. A change to a clip is heard everywhere it plays, and a person who wants one place to differ separates that place into a new clip.
 _Avoid_: Pattern, loop, phrase, region, take
+
+**Section**:
+A named stretch of an arrangement with a start and an end, such as an intro, a verse, or a chorus. It covers every track, so moving, repeating, or cutting a section does the same to everything that plays in it. An arrangement can have no sections.
+_Avoid_: Part, marker, region, block, scene
