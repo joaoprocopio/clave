@@ -15,3 +15,7 @@ _Avoid_: AI-native, AI-powered
 **Project**:
 Where a person keeps all the material of a song, from the first idea to the finished master. A project is made for one song, and clave lets a person keep several songs in it.
 _Avoid_: Song, session, set, production, work
+
+**Arrangement**:
+One layout of a song in time, exported on its own, such as a long beat for a singer or the finished song. All the arrangements of a project share its sounds and its mix, so a better kick is better in every arrangement.
+_Avoid_: Version, timeline, cut, sequence, edit
