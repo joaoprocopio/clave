@@ -13,7 +13,7 @@ Built so that any agent can work on a project the way a coding agent works on a 
 _Avoid_: AI-native, AI-powered
 
 **Project**:
-Where a person keeps all the material of a song, from the first idea to the finished master. A project is made for one song, and clave lets a person keep several songs in it.
+Where a person keeps all the material of a song, from the first idea to the finished song. A project is made for one song, and clave lets a person keep several songs in it.
 _Avoid_: Song, session, set, production, work
 
 **Arrangement**:
@@ -39,3 +39,7 @@ _Avoid_: Stack, folder, submix, kit
 **Bus**:
 A place that several tracks or groups send some of their sound to, each in its own amount, to share effects such as one reverb. The track still plays as before, and it can send to many buses.
 _Avoid_: Return, aux, send, shared effect, channel
+
+**Master**:
+The last place that all the sound of a project passes through before export, with a volume and effects for the whole song. A finished file is an exported song, never a master.
+_Avoid_: Main, output, stereo out, mix bus, final
