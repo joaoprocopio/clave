@@ -35,3 +35,7 @@ _Avoid_: Part, marker, region, block, scene
 **Group**:
 Several tracks kept together, with a volume and effects of their own, such as the kick, the snare, and the hat that make up the drums. A track is in one group at most, and all of its sound passes through that group.
 _Avoid_: Stack, folder, submix, kit
+
+**Bus**:
+A place that several tracks or groups send some of their sound to, each in its own amount, to share effects such as one reverb. The track still plays as before, and it can send to many buses.
+_Avoid_: Return, aux, send, shared effect, channel
