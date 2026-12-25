@@ -19,3 +19,7 @@ _Avoid_: Song, session, set, production, work
 **Arrangement**:
 One layout of a song in time, exported on its own, such as a long beat for a singer or the finished song. All the arrangements of a project share its sounds and its mix, so a better kick is better in every arrangement.
 _Avoid_: Version, timeline, cut, sequence, edit
+
+**Track**:
+Everything about one sound of a song in one place, such as the kick or the vocals: the sound itself, when it plays, its volume, and its effects. The whole piece of music is a song, never a track.
+_Avoid_: Channel, instrument, part, lane, voice
