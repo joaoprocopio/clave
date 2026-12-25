@@ -40,6 +40,6 @@ _Avoid_: Stack, folder, submix, kit
 A place that several tracks or groups send some of their sound to, each in its own amount, to share effects such as one reverb. The track still plays as before, and it can send to many buses.
 _Avoid_: Return, aux, send, shared effect, channel
 
-**Master**:
-The last place that all the sound of a project passes through before export, with a volume and effects for the whole song. A finished file is an exported song, never a master.
-_Avoid_: Main, output, stereo out, mix bus, final
+**Main**:
+The last place that all the sound of a project passes through before export, with a volume and effects for the whole song.
+_Avoid_: Master, output, stereo out, mix bus, final
