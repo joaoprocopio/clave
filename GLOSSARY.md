@@ -11,3 +11,7 @@ _Avoid_: Assistant, copilot, bot
 **Agent-native**:
 Built so that any agent can work on a project the way a coding agent works on a codebase: read all of it, change any part of it, and check the result. Everything a person can do in the window is open to the agent, and clave itself contains no AI.
 _Avoid_: AI-native, AI-powered
+
+**Project**:
+Where a person keeps all the material of a song, from the first idea to the finished master. A project is made for one song, and clave lets a person keep several songs in it.
+_Avoid_: Song, session, set, production, work
