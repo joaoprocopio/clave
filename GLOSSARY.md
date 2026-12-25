@@ -31,3 +31,7 @@ _Avoid_: Pattern, loop, phrase, region, take
 **Section**:
 A named stretch of an arrangement with a start and an end, such as an intro, a verse, or a chorus. It covers every track, so moving, repeating, or cutting a section does the same to everything that plays in it. An arrangement can have no sections.
 _Avoid_: Part, marker, region, block, scene
+
+**Group**:
+Several tracks kept together, with a volume and effects of their own, such as the kick, the snare, and the hat that make up the drums. A track is in one group at most, and all of its sound passes through that group.
+_Avoid_: Stack, folder, submix, kit
