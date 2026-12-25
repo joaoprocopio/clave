@@ -51,3 +51,7 @@ _Avoid_: Generator, sound, synth, sampler, plugin
 **Effect**:
 What changes a sound that already exists, such as a reverb, a compressor, or an equalizer. An effect sits on a track, a group, a bus, or the main.
 _Avoid_: FX, processor, insert, device, filter
+
+**Automation**:
+A setting that changes along an arrangement, such as a piano that gets quieter in the verse and returns in the chorus. It belongs to the arrangement, so it moves with the section it is in.
+_Avoid_: Envelope, curve, modulation, ramp, movement
