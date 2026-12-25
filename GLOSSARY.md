@@ -55,3 +55,7 @@ _Avoid_: FX, processor, insert, device, filter
 **Automation**:
 A setting that changes along an arrangement, such as a piano that gets quieter in the verse and returns in the chorus. It belongs to the arrangement, so it moves with the section it is in.
 _Avoid_: Envelope, curve, modulation, ramp, movement
+
+**Reference**:
+A finished song, usually by someone else, that a person keeps in a project to compare their own song with. It is never part of an export.
+_Avoid_: Reference track, target, guide, benchmark, model, example
