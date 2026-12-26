@@ -77,16 +77,26 @@ The method also depends on skilled artists, strong engineers, time, and a reputa
 
 ## What the video claims
 
-[AI Is Making a Different Kind of Genius...](https://www.youtube.com/watch?v=2Yfnp5A1zWo) came out on 23 December 2026. YouTube blocked its transcript here. We read its description and [one blog post about it](https://www.sebastianantony.com/same-tools-different-results/), so this list is incomplete, and some wording may belong to the blogger.
+[AI Is Making a Different Kind of Genius...](https://www.youtube.com/watch?v=2Yfnp5A1zWo) came out on 23 December 2026 on the channel The Mindful Machine. We read its automatic captions in full. The narrator's main argument is that direction and technical execution used to be one job, and that AI separates them.
 
-| Claim | What the sources say |
-| --- | --- |
-| Artists pay Rubin for confidence in his taste | Supported by his own words |
-| He has no technical ability | He says so, but his early records contradict it |
-| Craft kept people out of music, and AI removes that barrier | Rubin agrees. He [compares it to punk](https://podscripts.co/podcasts/the-a16z-show/rick-rubin-vibe-coding-is-the-punk-rock-of-software) |
-| He took things away until Johnny Cash's bare sound remained | Too simple. He planned a record with a band and found that the demos were better |
-| The same AI makes two people more different | Not found in anything he said |
-| People with no use for AI are not really creative | His own practice contradicts it |
+| Time | Claim | What the sources say |
+| --- | --- | --- |
+| [00:00](https://www.youtube.com/watch?v=2Yfnp5A1zWo&t=0s) | Artists pay Rubin for confidence in his taste, and he has no technical ability | He says both. His early records contradict the second |
+| [01:59](https://www.youtube.com/watch?v=2Yfnp5A1zWo&t=119s) | People with no use for AI are not creative, and Rubin agrees | We found no such statement, and he does not use AI for music or writing. At [13:26](https://www.youtube.com/watch?v=2Yfnp5A1zWo&t=806s) the narrator exempts people who object to AI or who love the manual work |
+| [03:54](https://www.youtube.com/watch?v=2Yfnp5A1zWo&t=234s) | Rubin already directed "his agents" from the couch | Partly. They were engineers and musicians with ideas of their own |
+| [04:18](https://www.youtube.com/watch?v=2Yfnp5A1zWo&t=258s) | Coding by talking to AI is like punk rock, because an idea is enough | [His own comparison](https://podscripts.co/podcasts/the-a16z-show/rick-rubin-vibe-coding-is-the-punk-rock-of-software) |
+| [10:21](https://www.youtube.com/watch?v=2Yfnp5A1zWo&t=621s) | Craft, taste, and imagination are separate, and craft kept people out until AI | The split is the narrator's. Rubin agrees that expertise kept people out |
+| [15:22](https://www.youtube.com/watch?v=2Yfnp5A1zWo&t=922s) | His whole life proves that creativity does not need technical skill | Not supported. The video leaves out that he programmed beats and played guitar in those years |
+| [16:08](https://www.youtube.com/watch?v=2Yfnp5A1zWo&t=968s) | He stripped Johnny Cash down to a voice and a guitar | Too simple. He planned a record with a band and found that the demos were better |
+| [18:25](https://www.youtube.com/watch?v=2Yfnp5A1zWo&t=1105s) | AI widens the gap between people, because it multiplies their differences | A prediction by the narrator. We did not find it in anything Rubin said |
+| [19:10](https://www.youtube.com/watch?v=2Yfnp5A1zWo&t=1150s) | AI cannot supply imagination, judgement, or initiative | Close to what Rubin says about point of view and work ethic |
+
+The narrator also describes taste as something trained: ["a lifetime of deep listening"](https://www.youtube.com/watch?v=2Yfnp5A1zWo&t=989s). That agrees with the rest of this research.
+
+Two parts are about software and matter to clave more than to Rubin:
+
+- **An agent drove a common DAW.** The narrator says that [Gemini worked the controls of FL Studio](https://www.youtube.com/watch?v=2Yfnp5A1zWo&t=184s) for them. We did not check this.
+- **Finished software is dying.** The narrator expects people to ask for the tool that they need, such as ["six stems, a piano roll, and a big knob for the chorus"](https://www.youtube.com/watch?v=2Yfnp5A1zWo&t=465s), built for one person and one job.
 
 ## Whether taste is enough without technique
 
@@ -108,6 +118,7 @@ This section is our inference.
 | The person hears versions side by side without knowing which is which, and returns to an early one | [What the first version lets someone finish](https://github.com/joaoprocopio/clave/issues/10) |
 | The person directs with vague words such as "brighter but not brighter", and gets a result soon enough to react again | [Act out the first session](https://github.com/joaoprocopio/clave/issues/11) |
 | The person can take over by hand at any moment, as Rubin did on his first records | [Whether clave ships functions or building blocks that agents combine](https://github.com/joaoprocopio/clave/issues/18) |
+| The person asks for the controls that a song needs, as the video proposes, or finds them already in clave | [Whether clave ships functions or building blocks that agents combine](https://github.com/joaoprocopio/clave/issues/18) |
 | Words suit structure and feeling. A voice suits rhythm, entries, and melody | [How an idea gets into clave](https://github.com/joaoprocopio/clave/issues/20) |
 
 ### What does not transfer
@@ -118,7 +129,7 @@ This section is our inference.
 
 ## Limits of this research
 
-- **Transcripts**: the Rick Beato and a16z interviews were read as automatic transcripts, so check the audio before quoting them.
+- **Transcripts**: the video and the Rick Beato and a16z interviews were read as automatic transcripts, so check the audio before quoting them.
 - **Access**: Conversations with Tyler and the URM podcast refused our second check of the wording. Rolling Stone sends automated readers to a paid service, so check its quotes by hand.
 - **The book**: we read excerpts and reviews of *The Creative Act*, not the whole book.
 - **Memory**: most accounts are about successful records, told years later.
