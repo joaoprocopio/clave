@@ -59,3 +59,7 @@ _Avoid_: Envelope, curve, modulation, ramp, movement
 **Reference**:
 A finished song, usually by someone else, that a person keeps in a project to compare their own song with. It is never part of an export.
 _Avoid_: Reference track, target, guide, benchmark, model, example
+
+**Change**:
+One thing that a person or an agent did to a project, such as a new clip or a lower volume. clave records every change as it happens, with who made it and an identifier of its own. The record only grows, so taking back a change adds another change.
+_Avoid_: Commit, edit, entry, operation, event, step
